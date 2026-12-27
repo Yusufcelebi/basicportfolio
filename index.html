@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portföy | Adınız Soyadınız</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo" onclick="goTo('home')">✦ Portföy</div>
+  <ul class="nav-links">
+    <li><a href="#" data-nav="home">Ana Sayfa</a></li>
+    <li><a href="#" data-nav="about">Hakkımda</a></li>
+    <li><a href="#" data-nav="projects">Projeler</a></li>
+    <li><a href="#" data-nav="blog">Blog</a></li>
+    <li><a href="#" data-nav="contact">İletişim</a></li>
+  </ul>
+  <div class="theme-picker">
+    <button class="theme-btn" id="themeBtn" aria-label="Tema seç">🌙</button>
+    <div class="theme-menu" id="themeMenu">
+      <button class="theme-option" data-theme="dark"><span class="theme-dot" style="background:linear-gradient(135deg,#6366f1,#a855f7)"></span>Karanlık</button>
+      <button class="theme-option" data-theme="light"><span class="theme-dot" style="background:linear-gradient(135deg,#f8fafc,#cbd5e1)"></span>Aydınlık</button>
+      <button class="theme-option" data-theme="sunset"><span class="theme-dot" style="background:linear-gradient(135deg,#f97316,#ec4899)"></span>Gün Batımı</button>
+      <button class="theme-option" data-theme="ocean"><span class="theme-dot" style="background:linear-gradient(135deg,#06b6d4,#3b82f6)"></span>Okyanus</button>
+    </div>
+  </div>
+</nav>
+
+<div class="stage">
+
+  <!-- HOME -->
+  <section class="page active" data-page="home">
+    <div class="page-inner">
+      <div class="hero-wrap">
+        <span class="hero-tag">✨ Hoş Geldiniz</span>
+        <h1>Merhaba, ben <span>Adınız</span></h1>
+        <p>Modern web teknolojileriyle kullanıcı dostu deneyimler tasarlıyorum. Sağ alttaki site haritasından veya menüden gezinebilirsin.</p>
+        <div>
+          <button class="btn" onclick="goTo('projects')">Projelerimi Gör</button>
+          <button class="btn btn-outline" onclick="goTo('contact')">İletişime Geç</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="page" data-page="about">
+    <div class="page-inner">
+      <div class="page-head">
+        <button class="back-btn" onclick="goTo('home')">← Ana Sayfa</button>
+        <span class="crumb">Portföy / <b>Hakkımda</b></span>
+      </div>
+      <h2 class="section-title">Hakkımda</h2>
+      <p class="section-sub">Kendimden kısaca bahsedeyim</p>
+      <div class="about-grid">
+        <div class="avatar">A</div>
+        <div class="about-text">
+          <h3>Merhaba! 👋</h3>
+          <p>Adınız Soyadınız olarak web geliştirme ve tasarım alanında çalışıyorum. Kullanıcı odaklı, performanslı ve estetik çözümler üretmeyi seviyorum.</p>
+          <p>Son birkaç yıldır çeşitli projelerde yer aldım ve her projede yeni şeyler öğrenmeye devam ediyorum.</p>
+          <div class="skills">
+            <span class="skill">HTML5</span>
+            <span class="skill">CSS3</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">React</span>
+            <span class="skill">Node.js</span>
+            <span class="skill">UI/UX</span>
+            <span class="skill">Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="page" data-page="projects">
+    <div class="page-inner">
+      <div class="page-head">
+        <button class="back-btn" onclick="goTo('home')">← Ana Sayfa</button>
+        <span class="crumb">Portföy / <b>Projeler</b></span>
+      </div>
+      <h2 class="section-title">Projelerim</h2>
+      <p class="section-sub">Son dönemde geliştirdiğim bazı çalışmalar</p>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-icon">🚀</div>
+          <h3>E-Ticaret Platformu</h3>
+          <p>Modern arayüze sahip, ödeme entegrasyonu çalışan bir e-ticaret sitesi.</p>
+          <div class="project-tags"><span class="project-tag">React</span><span class="project-tag">Node.js</span><span class="project-tag">MongoDB</span></div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon">📊</div>
+          <h3>Analiz Paneli</h3>
+          <p>Gerçek zamanlı verileri görselleştiren interaktif bir dashboard uygulaması.</p>
+          <div class="project-tags"><span class="project-tag">Vue.js</span><span class="project-tag">Chart.js</span></div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon">📱</div>
+          <h3>Mobil Uygulama</h3>
+          <p>Günlük alışkanlıkları takip etmeye yardımcı bir mobil uygulama.</p>
+          <div class="project-tags"><span class="project-tag">React Native</span><span class="project-tag">Firebase</span></div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon">🎨</div>
+          <h3>Portföy Tasarımı</h3>
+          <p>Kreatif ajanslar için özel hazırlanmış minimalist web tasarımı.</p>
+          <div class="project-tags"><span class="project-tag">HTML</span><span class="project-tag">CSS</span><span class="project-tag">GSAP</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG LİSTESİ -->
+  <section class="page" data-page="blog">
+    <div class="page-inner">
+      <div class="page-head">
+        <button class="back-btn" onclick="goTo('home')">← Ana Sayfa</button>
+        <span class="crumb">Portföy / <b>Blog</b></span>
+      </div>
+      <h2 class="section-title">Blog Yazılarım</h2>
+      <p class="section-sub">Yazılım, tasarım ve deneyimlerim üzerine düşüncelerim</p>
+      <div class="blog-list">
+        <div class="blog-item" onclick="goTo('blog-post-1')">
+          <div class="blog-item-icon">⚡</div>
+          <div class="blog-item-body">
+            <div class="blog-item-meta">12 Aralık 2025 · 5 dk okuma</div>
+            <h3>Modern Web Geliştirmenin Püf Noktaları</h3>
+            <p>Performans, erişilebilirlik ve kullanıcı deneyimi üzerine pratik öneriler.</p>
+          </div>
+          <span class="blog-item-arrow">→</span>
+        </div>
+        <div class="blog-item" onclick="goTo('blog-post-2')">
+          <div class="blog-item-icon">🎨</div>
+          <div class="blog-item-body">
+            <div class="blog-item-meta">5 Aralık 2025 · 4 dk okuma</div>
+            <h3>CSS Animasyonlarına Giriş</h3>
+            <p>Akıcı ve zarif geçişler için temel prensipler ve ilham veren örnekler.</p>
+          </div>
+          <span class="blog-item-arrow">→</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG POST 1 -->
+  <section class="page" data-page="blog-post-1">
+    <div class="page-inner">
+      <div class="page-head">
+        <button class="back-btn" onclick="goTo('blog')">← Blog</button>
+        <span class="crumb">Portföy / Blog / <b>Modern Web</b></span>
+      </div>
+      <h2 class="section-title">Modern Web Geliştirmenin Püf Noktaları</h2>
+      <div class="blog-detail-meta">
+        <span>📅 12 Aralık 2025</span><span>⏱️ 5 dk okuma</span><span>✍️ Adınız Soyadınız</span>
+      </div>
+      <div class="blog-detail-content">
+        <p>Modern web geliştirme, sadece çalışan kod yazmak değil, aynı zamanda <strong>hızlı, erişilebilir ve kullanıcı dostu</strong> deneyimler üretmek demektir.</p>
+        <h3>1. Performans Önce Gelir</h3>
+        <p>Kullanıcıların bir siteyi terk etme süresi ortalama <code>3 saniye</code>. Bu yüzden ilk yükleme süresini minimumda tutmak kritik.</p>
+        <blockquote>"En hızlı kod, hiç yazılmayan koddur."</blockquote>
+        <h3>2. Erişilebilirlik Göz Ardı Edilmemeli</h3>
+        <p>Semantik HTML, doğru kontrast oranları ve klavye navigasyonu, siteni herkes için daha kullanışlı hale getirir.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG POST 2 -->
+  <section class="page" data-page="blog-post-2">
+    <div class="page-inner">
+      <div class="page-head">
+        <button class="back-btn" onclick="goTo('blog')">← Blog</button>
+        <span class="crumb">Portföy / Blog / <b>CSS Animasyonları</b></span>
+      </div>
+      <h2 class="section-title">CSS Animasyonlarına Giriş</h2>
+      <div class="blog-detail-meta">
+        <span>📅 5 Aralık 2025</span><span>⏱️ 4 dk okuma</span><span>✍️ Adınız Soyadınız</span>
+      </div>
+      <div class="blog-detail-content">
+        <p>CSS animasyonları, kullanıcı deneyimini zenginleştirmenin en etkili yollarından biridir. Doğru kullanıldığında arayüzüne hayat verir.</p>
+        <h3>1. Transition ile Başla</h3>
+        <p>Basit hover efektleri için <code>transition</code> yeterlidir. Örneğin: <code>transition: all 0.3s ease;</code></p>
+        <h3>2. Keyframes ile Güçlen</h3>
+        <p>Daha karmaşık animasyonlar için <code>@keyframes</code> kullan. Sonsuz döngüler, giriş/çıkış efektleri burada devreye girer.</p>
+        <blockquote>"İyi animasyon, kullanıcının fark etmediği animasyondur."</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="page" data-page="contact">
+    <div class="page-inner">
+      <div class="page-head">
+        <button class="back-btn" onclick="goTo('home')">← Ana Sayfa</button>
+        <span class="crumb">Portföy / <b>İletişim</b></span>
+      </div>
+      <h2 class="section-title">İletişim</h2>
+      <p class="section-sub">Bir projeniz mi var? Konuşalım!</p>
+      <div class="contact-box">
+        <h3>Birlikte çalışalım 🚀</h3>
+        <p>Fikirlerinizi hayata geçirmek için bana ulaşabilirsiniz. En kısa sürede dönüş yapacağım.</p>
+        <div class="contact-links">
+          <a href="mailto:ornek@email.com">📧 E-posta</a>
+          <a href="#" target="_blank">💼 LinkedIn</a>
+          <a href="#" target="_blank">🐙 GitHub</a>
+          <a href="#" target="_blank">🐦 Twitter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="transition-overlay" id="overlay"></div>
+
+<!-- SITE HARİTASI -->
+<aside class="sitemap" id="sitemap">
+  <div class="sitemap-header">
+    <span>Site Haritası</span>
+    <button class="sitemap-toggle" id="sitemapToggle" aria-label="Aç/Kapat">▾</button>
+  </div>
+  <div class="sitemap-tree">
+    <button class="sitemap-node" data-nav="home"><span class="dot"></span>Ana Sayfa</button>
+    <button class="sitemap-node" data-nav="about"><span class="dot"></span>Hakkımda</button>
+    <button class="sitemap-node" data-nav="projects"><span class="dot"></span>Projeler</button>
+    <button class="sitemap-node" data-nav="blog"><span class="dot"></span>Blog</button>
+    <div class="sitemap-sub">
+      <button class="sitemap-node" data-nav="blog-post-1"><span class="dot"></span>Modern Web</button>
+      <button class="sitemap-node" data-nav="blog-post-2"><span class="dot"></span>CSS Animasyonları</button>
+    </div>
+    <button class="sitemap-node" data-nav="contact"><span class="dot"></span>İletişim</button>
+  </div>
+</aside>
+
+<div class="info">Şu an: <b id="currentLabel">Ana Sayfa</b></div>
+<div class="hint">💡 ← → ↑ ↓ tuşlarıyla gezinebilirsin</div>
+
+<script src="script.js"></script>
+</body>
+</html>
