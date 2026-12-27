@@ -214,26 +214,16 @@
 
 <div class="transition-overlay" id="overlay"></div>
 
-<!-- SITE HARİTASI -->
-<aside class="sitemap" id="sitemap">
-  <div class="sitemap-header">
-    <span>Site Haritası</span>
-    <button class="sitemap-toggle" id="sitemapToggle" aria-label="Aç/Kapat">▾</button>
+<!-- HARİTA PANELİ -->
+<aside class="map-panel" id="mapPanel">
+  <div class="map-header">
+    <span>Harita</span>
+    <span class="now" id="mapNow">Ana Sayfa</span>
+    <button class="map-toggle" id="mapToggle" aria-label="Aç/Kapat">▾</button>
   </div>
-  <div class="sitemap-tree">
-    <button class="sitemap-node" data-nav="home"><span class="dot"></span>Ana Sayfa</button>
-    <button class="sitemap-node" data-nav="about"><span class="dot"></span>Hakkımda</button>
-    <button class="sitemap-node" data-nav="projects"><span class="dot"></span>Projeler</button>
-    <button class="sitemap-node" data-nav="blog"><span class="dot"></span>Blog</button>
-    <div class="sitemap-sub">
-      <button class="sitemap-node" data-nav="blog-post-1"><span class="dot"></span>Modern Web</button>
-      <button class="sitemap-node" data-nav="blog-post-2"><span class="dot"></span>CSS Animasyonları</button>
-    </div>
-    <button class="sitemap-node" data-nav="contact"><span class="dot"></span>İletişim</button>
-  </div>
+  <div class="map-grid" id="mapGrid"></div>
 </aside>
 
-<div class="info">Şu an: <b id="currentLabel">Ana Sayfa</b></div>
 <div class="hint">💡 ← → ↑ ↓ tuşlarıyla gezinebilirsin</div>
 
 <script src="script.js"></script>
